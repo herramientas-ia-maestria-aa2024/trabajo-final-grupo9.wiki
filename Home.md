@@ -90,14 +90,14 @@ El segundo dataset fue importado a través de una consulta SQL y leído en el cu
 - Renombrado de columnas a nombres en español.
 - Generación de una muestra con la librería Skimpy.
 
-![Figura 1: Visualización del primer Dataset](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/tree/main/Images/figura1.png)
+![Figura 1: Visualización del primer Dataset](Images/Fig 1.png)
 
 **Segundo Dataset:**
 - Eliminación de caracteres específicos y espacios en blanco.
 - Asignación de "NaN" a filas con la denominación "None".
 - Generación de una muestra del dataset final.
 
-![Figura 2: Presentación del segundo Dataset](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/tree/main/Images/figura2.png)
+![Figura 2: Presentación del segundo Dataset](Images/Fig 2.png)
 
 ### 4.5 Unión de Datasets
 
@@ -119,7 +119,7 @@ Se crearon cinco nuevas columnas en el dataset final:
 **Librería:** Matplotlib  
 **Descripción:** Cuadro de dispersión que relaciona el Índice de costos de suscripción móvil con una proyección logarítmica de la población de diferentes países de la región de América.
 
-![Figura 3: Primera Visualización con Librería Matplotlib](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/tree/main/Images/figura3.png)
+![Figura 3: Primera Visualización con Librería Matplotlib](Images/Fig 1.png)
 
 ### Segunda Visualización
 
