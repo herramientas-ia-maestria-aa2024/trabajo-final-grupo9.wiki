@@ -97,7 +97,7 @@ El segundo dataset fue importado a través de una consulta SQL y leído en el cu
 - Asignación de "NaN" a filas con la denominación "None".
 - Generación de una muestra del dataset final.
 
-![Figura 2: Presentación del segundo Dataset](Images/Fig 2.png)
+![Figura 2: Presentación del segundo Dataset](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/blob/9bf7a1b5c27ba3f9c23cc7d84e12b09ffc3b5bfd/Images/Fig%202.png)
 
 ### 4.5 Unión de Datasets
 
@@ -119,14 +119,14 @@ Se crearon cinco nuevas columnas en el dataset final:
 **Librería:** Matplotlib  
 **Descripción:** Cuadro de dispersión que relaciona el Índice de costos de suscripción móvil con una proyección logarítmica de la población de diferentes países de la región de América.
 
-![Figura 3: Primera Visualización con Librería Matplotlib](Images/Fig 1.png)
+![Figura 3: Primera Visualización con Librería Matplotlib](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/blob/9bf7a1b5c27ba3f9c23cc7d84e12b09ffc3b5bfd/Images/Fig%203.png)
 
 ### Segunda Visualización
 
 **Librería:** Matplotlib  
 **Descripción:** Cuadro estadístico de barras que refleja la relación entre banda ancha y la población de diferentes países de la región de América.
 
-![Figura 4: Segunda Visualización con Librería Matplotlib](figura4.png)
+![Figura 4: Segunda Visualización con Librería Matplotlib](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/blob/9bf7a1b5c27ba3f9c23cc7d84e12b09ffc3b5bfd/Images/Fig%204.png)
 
 ### Tercera Visualización
 
