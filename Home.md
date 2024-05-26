@@ -67,9 +67,103 @@ Este conjunto de datos provee métricas sobre la expansión de la tecnología di
 
 ## 4. Descripción de los pasos realizados en el proyecto
 
-### 4.1 Incluir una breve descripción de las visualizaciones generadas
+Inicialmente, el proyecto fue desarrollado en la plataforma de Google Colab, una herramienta que permite la creación de notebooks interactivos y facilita la colaboración directa entre usuarios con acceso compartido.
+
+### 4.1 Instalación e Importación de Librerías
+
+La primera parte del proyecto consistió en la instalación e importación de librerías esenciales como Pandas, NumPy, Matplotlib, SQLite, entre otras.
+
+### 4.2 Consumo de la Primera Base de Datos
+
+Se realizó el consumo de la primera base de datos utilizando la librería Pandas. Este dataset fue leído directamente en el cuaderno de trabajo.
+
+### 4.3 Lectura del Segundo Dataset
+
+El segundo dataset fue importado a través de una consulta SQL y leído en el cuaderno de trabajo utilizando Pandas.
+
+### 4.4 Acondicionamiento de los Datasets
+
+**Primer Dataset:**
+- Limpieza de columnas innecesarias.
+- Conversión de indicadores a columnas.
+- Eliminación de filas con valores nulos y aquellas con más del 50% de valores faltantes.
+- Renombrado de columnas a nombres en español.
+- Generación de una muestra con la librería Skimpy.
+
+![Figura 1: Visualización del primer Dataset](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/tree/main/Images/figura1.png)
+
+**Segundo Dataset:**
+- Eliminación de caracteres específicos y espacios en blanco.
+- Asignación de "NaN" a filas con la denominación "None".
+- Generación de una muestra del dataset final.
+
+![Figura 2: Presentación del segundo Dataset](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/tree/main/Images/figura2.png)
+
+### 4.5 Unión de Datasets
+
+Se realizó la unión de los dos datasets utilizando las columnas “País”. Se corrigieron nombres de ciertos países y se eliminaron columnas innecesarias. Se presentó una muestra del dataset final.
+
+### 4.6 Creación de Nuevas Columnas
+
+Se crearon cinco nuevas columnas en el dataset final:
+1. Tasa de penetración de banda ancha (suma de suscripciones activas de banda ancha fija y móvil).
+2. Proporción de banda ancha de alta velocidad.
+3. Índices de costos de suscripción móvil.
+4. Relación de banda ancha con respecto a la población.
+5. Porcentajes de población urbana.
+
+## 4.1 Descripción de las visualizaciones generadas
+
+### Primera Visualización
+
+**Librería:** Matplotlib  
+**Descripción:** Cuadro de dispersión que relaciona el Índice de costos de suscripción móvil con una proyección logarítmica de la población de diferentes países de la región de América.
+
+![Figura 3: Primera Visualización con Librería Matplotlib](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/tree/main/Images/figura3.png)
+
+### Segunda Visualización
+
+**Librería:** Matplotlib  
+**Descripción:** Cuadro estadístico de barras que refleja la relación entre banda ancha y la población de diferentes países de la región de América.
+
+![Figura 4: Segunda Visualización con Librería Matplotlib](figura4.png)
+
+### Tercera Visualización
+
+**Librería:** Bokeh  
+**Descripción:** Gráfico interactivo que permite descargar, ampliar la imagen y seleccionar zonas específicas. Relación entre la cantidad de individuos que usan internet en una población urbana en diferentes países de América.
+
+![Figura 5: Primera visualización con Librería Bokeh](figura5.png)
+
+### Cuarta Visualización
+
+**Librería:** Bokeh  
+**Descripción:** Relación entre el porcentaje de matriculación bruta en educación terciaria y la tasa de penetración de banda ancha en diferentes países de América.
+
+![Figura 6: Segunda visualización con Librería Bokeh](figura6.png)
+
+### Quinta Visualización
+
+**Librería:** Pygwalker  
+**Descripción:** Gráfico que representa diferentes métricas a través de la longitud y latitud en un mapa mundial.
+
+![Figura 7: Primera visualización con Librería Pygwalker](figura7.png)
+
+### Sexta Visualización
+
+**Librería:** Pygwalker  
+**Descripción:** Gráfico similar al anterior, que permite visualizar diferentes características y métricas en un punto específico del mapa mundial.
+
+![Figura 8: Segunda visualización con Librería Pygwalker](figura8.png)
 
 ## 5. Conclusiones
+
+Las conclusiones de este proyecto destacan el uso de metodologías de investigación aplicadas a bases de datos con información demográfica y tecnológica. Estas bases de datos no solo son útiles en contextos educativos, sino también en ámbitos profesionales para determinar estadísticas y predecir comportamientos futuros.
+
+El proyecto demostró la importancia de herramientas y librerías de IA que simplifican la codificación y permiten obtener resultados adecuados. Además, el uso de diversas librerías de visualización mostró cómo cada una puede ofrecer distintas perspectivas y funcionalidades para el análisis de datos.
+
+En resumen, el proyecto permitió la interacción entre varias tecnologías, librerías, códigos y plataformas, lo que resulta esencial para el desarrollo adecuado de aplicaciones de IA. Este enfoque práctico y aplicado facilita el estudio y la implementación de futuras tecnologías de IA en diversos contextos profesionales.
+
 
 ## 6. Bibliografía
 
