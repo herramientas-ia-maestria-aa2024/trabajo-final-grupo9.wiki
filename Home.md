@@ -90,7 +90,7 @@ El segundo dataset fue importado a través de una consulta SQL y leído en el cu
 - Renombrado de columnas a nombres en español.
 - Generación de una muestra con la librería Skimpy.
 
-![Figura 1: Visualización del primer Dataset](trabajo-final-grupo9/Images/Fig 1.png)
+![Figura 1: Visualización del primer Dataset](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/blob/9bf7a1b5c27ba3f9c23cc7d84e12b09ffc3b5bfd/Images/Fig%201.png)
 
 **Segundo Dataset:**
 - Eliminación de caracteres específicos y espacios en blanco.
