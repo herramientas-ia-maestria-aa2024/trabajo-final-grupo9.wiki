@@ -46,6 +46,14 @@ Skimpy es una herramienta de Python para imprimir resúmenes de DataFrames, est�
 
 Google Colab es un entorno de notebook que permite escribir y ejecutar Python en el navegador con configuraciones que facilitan el uso compartido de proyectos y el acceso a recursos de computación sin necesidad de configuración (Bisong, 2019).
 
+### 2.8 Bokeh
+
+Bokeh es una libreria para realizar vizualizaciones interactivas de alta calidad. Los gráficos se generan utilizando HTML, CSS y JavaScript lo que permite que sean interactivos, personalizables y puedan adaptarse a diferentes dispositivos (DataScienTest, 2023).
+
+### 2.9 Pygwalker
+
+Pygwalger es una libreria que permite realizar gráficos por medio de una interfaz de exploración interactiva. Se caracteriza por su agil integración a los notebooks.
+
 ## 3. Descripción del Dataset Usado
 
 Los conjuntos de datos descritos a continuación proporcionan información sobre aspectos sociodemográficos, económicos, tecnológicos y ambientales de todas las naciones.
@@ -176,3 +184,5 @@ En resumen, el proyecto permitió la interacción entre varias tecnologías, lib
 7. Bisong, E. (2019). Building machine learning and deep learning models on Google Cloud Platform: A comprehensive guide for beginners. Apress. https://doi.org/10.1007/978-1-4842-4470-8
 8. Global Country Information Dataset 2023: Datahub. (2023). Global Country Information Dataset 2023. Recuperado de https://datahub.io/global-country-information-2023
 9. International Telecommunication Union (ITU) Statistics: International Telecommunication Union. (2023). ITU Statistics. Recuperado de https://www.itu.int/en/ITU-D/Statistics/Pages/stat/default.aspx
+10. DataScienTest (2023). Bokeh: la biblioteca de visualización Python de nueva generación. https://datascientest.com/es/bokeh-la-biblioteca-de-visualizacion-python
+11. Nicolás Urrego (2023). Visualización avanzada de datos en Python: Guía para configurar y ejecutar PyGWalker. Medium. https://nicolasurrego.medium.com/visualización-avanzada-de-datos-descubre-el-poder-de-pygwalker-en-python-9d708724ddfb
