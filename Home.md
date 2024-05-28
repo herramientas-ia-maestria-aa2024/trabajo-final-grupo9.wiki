@@ -133,28 +133,28 @@ Se crearon cinco nuevas columnas en el dataset final:
 **Librería:** Bokeh  
 **Descripción:** Gráfico interactivo que permite descargar, ampliar la imagen y seleccionar zonas específicas. Relación entre la cantidad de individuos que usan internet en una población urbana en diferentes países de América.
 
-![Figura 5: Primera visualización con Librería Bokeh](figura5.png)
+![Figura 5: Primera visualización con Librería Bokeh](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/blob/528f0665cae9c80518f154515fa3b6a56208fac4/Images/Fig%205.png)
 
 ### Cuarta Visualización
 
 **Librería:** Bokeh  
 **Descripción:** Relación entre el porcentaje de matriculación bruta en educación terciaria y la tasa de penetración de banda ancha en diferentes países de América.
 
-![Figura 6: Segunda visualización con Librería Bokeh](figura6.png)
+![Figura 6: Segunda visualización con Librería Bokeh](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/blob/528f0665cae9c80518f154515fa3b6a56208fac4/Images/Fig%206.png)
 
 ### Quinta Visualización
 
 **Librería:** Pygwalker  
 **Descripción:** Gráfico que representa diferentes métricas a través de la longitud y latitud en un mapa mundial.
 
-![Figura 7: Primera visualización con Librería Pygwalker](figura7.png)
+![Figura 7: Primera visualización con Librería Pygwalker](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/blob/528f0665cae9c80518f154515fa3b6a56208fac4/Images/Fig%207.png)
 
 ### Sexta Visualización
 
 **Librería:** Pygwalker  
 **Descripción:** Gráfico similar al anterior, que permite visualizar diferentes características y métricas en un punto específico del mapa mundial.
 
-![Figura 8: Segunda visualización con Librería Pygwalker](figura8.png)
+![Figura 8: Segunda visualización con Librería Pygwalker](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo9/blob/528f0665cae9c80518f154515fa3b6a56208fac4/Images/Fig%208.png)
 
 ## 5. Conclusiones
 
