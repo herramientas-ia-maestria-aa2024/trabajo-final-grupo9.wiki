@@ -7,6 +7,9 @@
 #### Tarea: Trabajo Final Escrito
 
 #### Maestrantes: 
+* Alvarez Aguilar Antonio Alfredo
+* Mogrovejo Loyola Jose Daniel
+* Vivanco Gualan Ramiro Israe
 
 ##### Objetivo: Generar una aplicación de inteligencia artificial que use librerías de software libre a través de herramientas colaborativas.
 
